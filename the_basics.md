@@ -1,9 +1,5 @@
 # Developing With Configurable Company
 
-## What Is Configurable Companmy
-
-Configurable Company is a BepInEx plugin developed for Lethal Company. It contains an API to allow developers to create their own configurations in-game, letting the user modify the values whenever they want.
-
 ## How It Works
 
 This API will provide you with configuration builders to allow you to create and organize different variables that the player will be able to chenge while in game.
