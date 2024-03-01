@@ -18,13 +18,13 @@ The main features this API provides are:
 
 Everything you need to create your own configurations is located under the namespace `Amrv.ConfigurableCompany.API`.
 
-You can create [CPages](), [CCategories]() or [CSections]() to organize your settings into different parts to make them easy to read in-game.
+You can create [CPages](develop_pages), [CCategories](develop_categories) or [CSections](develop_sections) to organize your settings into different parts to make them easy to read in-game.
 
-You can create [CConfigs]() to get and update your values in real time.
+You can create [CConfigs](develop_configuration) to get and update your values in real time.
 
 There are also some helper methods located under `ConfigAPI` to create configurations from **BepInEx.ConfigEntry** or easily create pages, sections or categories without effort or builders.
 
-You can then get the values of your configurations with `config.Get<Type>()` with the updated value or listen to changes with [CEvents]().
+You can then get the values of your configurations with `config.Get<Type>()` with the updated value or listen to changes with [CEvents](listen_events).
 
 > **PRO TIP**  
 > You can create everything in different ways, these include using **Builder pattern**, **IDisposable usings** or **object initializers**.
@@ -33,9 +33,9 @@ You can then get the values of your configurations with `config.Get<Type>()` wit
 
 The API allows you to create your own types of configurations, they will only accept the values you choose and will be displayed the way you want.
 
-To create your own configuration type just extend `CType` to create your own type. more information in [creating custom configuration types]().
+To create your own configuration type just extend `CType` to create your own type. more information in [creating custom configuration types](develop_config_type).
 
-Most of the times if you add a custom type you also want to [create a custom display](), you can do so by extending `ConfigDisplay` class.
+Most of the times if you add a custom type you also want to [create a custom display](develop_config_display), you can do so by extending `ConfigDisplay` class.
 
 ## IDs And Declarations
 
@@ -47,4 +47,4 @@ This splits the ID into three sections, one identifiying the owner mod, another 
 
 Events provide you a way to instantly execute a method once something happens, this includes changes in configuratios, creation of pages, sections or categories and many more.
 
-You can see what events you can listen under the class `CEvents`. For more information check the [listening to events guide]().
+You can see what events you can listen under the class `CEvents`. For more information check the [listening to events guide](listen_events).

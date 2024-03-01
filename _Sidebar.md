@@ -1,28 +1,28 @@
-# [Home]()
+# [Home](Home)
 
 ## User manual
 
--   [Installation](wiki/user_install)
+-   [Installation](user_install)
 
 ## Developer manual
 
 ### Starting manual
 
--   [Setup](wiki/developer_install)
--   [Basics](wiki/the_basics)
+-   [Setup](developer_install)
+-   [Basics](the_basics)
 
 ### Intermediate manual
 
--   [Page development](wiki/develop_pages)
--   [Category development](wiki/develop_categories)
--   [Section development](wiki/develop_sections)
--   [Config development](wiki/develop_configuration)
--   [Event listening](wiki/listen_events)
+-   [Page development](develop_pages)
+-   [Category development](develop_categories)
+-   [Section development](develop_sections)
+-   [Config development](develop_configuration)
+-   [Event listening](listen_events)
 
 ### Advanced manual
 
--   [Custom configuration display](wiki/develop_config_display)
--   [Custom configuration types](wiki/develop_config_type)
+-   [Custom configuration display](develop_config_display)
+-   [Custom configuration types](develop_config_type)
 
 ---
 
