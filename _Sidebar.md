@@ -10,6 +10,7 @@
 
 -   [Setup](developer_install)
 -   [Basics](the_basics)
+-   [First config tutorial](first_config)
 
 ### Intermediate manual
 
