@@ -3,6 +3,7 @@
 ## User manual
 
 -   [Installation](user_install)
+-   [Usage](user_usage)
 
 ## Developer manual
 
