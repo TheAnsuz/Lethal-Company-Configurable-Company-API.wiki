@@ -1,3 +1,8 @@
+
+> [!IMPORTANT]
+> You don't need to "save preset" or "load preset" every time, once you save your configs, they are saved forever until you decide to modify them.
+> Presets are only used to share configs with your profile or save them for later use.
+
 ![Short information about what every button does](https://i.imgur.com/yd1E2mU.png)
 
 | [How to open](#how-to-open) | [Buttons](#buttons) | [Pages](#pages) | [Tooltips](#tooltip) | [Presets](#presets) | [Configuration panel](#configuration-panel) |
